@@ -1,0 +1,168 @@
+{
+  "script_version": "1.4.1",
+  "input": "data/hnd_presidentes.xlsx",
+  "unknown_lonlat": [
+    [
+      -86.3,
+      15.0
+    ]
+  ],
+  "unknown_lonlat_tol_deg": 1e-06,
+  "geocode_check": "output/geocode_check.csv",
+  "validation": {
+    "near_placeholder_deg": 0.05
+  },
+  "sheet": 0,
+  "columns": {
+    "seq": "seq",
+    "name": "Name",
+    "era": "Era",
+    "took_office": "Took offic",
+    "left_office": "Left offic",
+    "days": "mandate",
+    "status": "Status",
+    "party": "Party",
+    "birthplace": "Birthplace",
+    "department": "Department",
+    "country": "Country of",
+    "lon": "lon",
+    "lat": "lat"
+  },
+  "date_dayfirst": true,
+  "home_country": "Honduras",
+  "boundaries": {
+    "Honduras": "data/boundaries/hnd_adm1.geojson",
+    "Guatemala": "data/boundaries/gtm_adm0.geojson",
+    "Nicaragua": "data/boundaries/nic_adm0.geojson",
+    "El Salvador": "data/boundaries/slv_adm0.geojson"
+  },
+  "boundaries_source": "geoBoundaries gbOpen (HND ADM1; GTM, NIC, SLV ADM0), simplified",
+  "projected_crs": "EPSG:32616",
+  "output": "output/presidentes_flowmap.png",
+  "provenance": "output/presidentes_flowmap.provenance.json",
+  "dpi": 300,
+  "figsize": [
+    27,
+    32
+  ],
+  "layout": {
+    "node_level": "department",
+    "timeline_x": [
+      0.13,
+      0.27
+    ],
+    "era_x": 0.38,
+    "map_box": [
+      0.5,
+      0.18,
+      0.995,
+      0.8
+    ],
+    "y_range": [
+      0.04,
+      0.92
+    ],
+    "show_names": true,
+    "label_min_terms": 1,
+    "unknown_xy": [
+      0.52,
+      0.16
+    ],
+    "year_step": 50,
+    "offmap": {
+      "Panama": {
+        "xy": [
+          0.9,
+          0.12
+        ],
+        "label": "PANAMÁ (OFF MAP)"
+      },
+      "Panamá": {
+        "xy": [
+          0.9,
+          0.12
+        ],
+        "label": "PANAMÁ (OFF MAP)"
+      }
+    },
+    "collective": {
+      "keywords": [
+        "council of ministers",
+        "provisional government",
+        "military government council",
+        "junta"
+      ],
+      "xy": [
+        0.62,
+        0.1
+      ],
+      "label": "COLLECTIVE GOVERNMENT (NO SINGLE BIRTHPLACE)"
+    },
+    "label_offsets": {
+      "OCOTEPEQUE": [
+        -0.008,
+        0.0,
+        "right"
+      ],
+      "LA PAZ": [
+        0.006,
+        -0.004
+      ]
+    }
+  },
+  "text": {
+    "title": "Day 12: Power – Who Governed Honduras, and Where They Came From",
+    "subtitle": "Each line is one term in office · timeline circle = days in office · map circle = number of terms born in that department · color = era · dashed line = de facto",
+    "credits": "Data: list of terms from Wikipedia (List of presidents of Honduras); birthplaces researched, cross-checked against multiple sources and geocoded by Yanira A. Rivera · Boundaries: geoBoundaries · Cartography: Yanira A. Rivera · #30DayMapChallenge",
+    "unknown_label": "UNKNOWN BIRTHPLACE",
+    "no_era_label": "No era",
+    "dept_unknown_label": "HONDURAS (DEPARTMENT UNKNOWN)"
+  },
+  "style": {
+    "paper": "#F2F1FA",
+    "ink": "#2b2620",
+    "grid": "#ddd3bf",
+    "land": "#D3DFC6",
+    "land_foreign": "#E9EEE4",
+    "border": "#B9C4AE",
+    "font": "DejaVu Serif",
+    "era_palette": [
+      "#c98b4f",
+      "#7f97a6",
+      "#b5655c",
+      "#8c9a6e",
+      "#5f8a86",
+      "#c9a94f",
+      "#5f8a86",
+      "#9a6f52",
+      "#7d7aa6",
+      "#b87f96"
+    ],
+    "defacto_keywords": [
+      "facto"
+    ],
+    "fonts": {
+      "title": 38,
+      "subtitle": 22,
+      "names": 12,
+      "axis": 10,
+      "era": 10,
+      "places": 10,
+      "legend": 12,
+      "credits": 12
+    },
+    "halo": {
+      "width": 2.5,
+      "color": "#F2F1FA"
+    }
+  },
+  "web": {
+    "output": "output/web/index.html",
+    "sources": [
+      "List of terms: Wikipedia, List of presidents of Honduras",
+      "Birthplaces researched, cross-checked against multiple sources and geocoded by Yanira A. Rivera",
+      "Boundaries: geoBoundaries gbOpen (HND ADM1; GTM, NIC, SLV ADM0)"
+    ],
+    "intro": "Interactive version of the poster: tap a name, a ribbon, a place on the map or an era to light up only those terms; use + to zoom in and read the names."
+  }
+}

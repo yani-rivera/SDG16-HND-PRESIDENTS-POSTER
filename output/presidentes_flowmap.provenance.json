@@ -1,0 +1,44 @@
+{
+  "script": "scripts/main.py",
+  "script_version": "1.4.1",
+  "run_utc": "2026-11-29T20:38:46+00:00",
+  "command": "python scripts/main.py",
+  "environment": {
+    "python": "3.13.18",
+    "pandas": "3.0.5",
+    "geopandas": "1.2.0",
+    "matplotlib": "3.11.2"
+  },
+  "config": {
+    "path": "config/config.json",
+    "sha256": "d7a7e47d5c088de262eee370d7d144043bbf62acac75d99798659416a74e5090"
+  },
+  "input": {
+    "path": "data/hnd_presidentes.xlsx",
+    "sha256": "6ced66b7379b844f00d2a3460de67bd19819bf5892f3647de38a7328d2580704",
+    "rows": 131
+  },
+  "boundaries": {
+    "Honduras": {
+      "path": "data/boundaries/hnd_adm1.geojson",
+      "sha256": "f58a4e14721b7d6356d082f995350457c8a0df5b329efa1f7fb778f1cfd7e666"
+    },
+    "Guatemala": {
+      "path": "data/boundaries/gtm_adm0.geojson",
+      "sha256": "406be31fa7564e3ed986fed63ac72b197b22016a17b5666f5fd9991e12ccac24"
+    },
+    "Nicaragua": {
+      "path": "data/boundaries/nic_adm0.geojson",
+      "sha256": "b510dc3c86d37b35483b597dc851d67e8d03223a397a3e5b7c8babea9beca658"
+    },
+    "El Salvador": {
+      "path": "data/boundaries/slv_adm0.geojson",
+      "sha256": "c1935fac73e8cb02daeb5dff4ef480d8d4000e4a3c9a828941ff3f283f153b9e"
+    }
+  },
+  "boundaries_source": "geoBoundaries gbOpen (HND ADM1; GTM, NIC, SLV ADM0), simplified",
+  "output": {
+    "path": "output/presidentes_flowmap.png",
+    "sha256": "a785aab118033f14d10358fe1d28f7ae97176749d9d36b3347721e894c5c6bd3"
+  }
+}
